@@ -18,10 +18,33 @@ def _load_state(args: dict[str, Any]) -> dict[str, Any]:
     state_json = args.get("state_json")
     state_path = args.get("state_path")
     if state_json:
-        return cast(dict[str, Any], json.loads(str(state_json)))
-    if state_path:
-        return load_state(str(state_path))
-    raise ValueError("Provide state_json or state_path.")
+        state = json.loads(str(state_json))
+    elif state_path:
+        state = load_state(str(state_path))
+    else:
+        raise ValueError("Provide state_json or state_path.")
+    if not isinstance(state, dict):
+        raise ValueError("state must be an object")
+    order = state.get("order")
+    if not isinstance(order, dict):
+        raise ValueError("state.order must be an object")
+    for field in ("date", "total"):
+        if field not in order:
+            raise ValueError(f"state.order is missing required key {field!r}")
+    if not isinstance(order["date"], str) or not isinstance(state.get("as_of"), str):
+        raise ValueError("state.order.date and state.as_of must be date strings")
+    if not isinstance(order["total"], (str, int, float)):
+        raise ValueError("state.order.total must be numeric")
+    for field in ("items", "dietary_profiles", "substitutions", "sourcing_research",
+                  "pulses", "preferences", "visits", "corrections", "draft_edit_events",
+                  "adapter_matrix"):
+        if field in state and (not isinstance(state[field], list) or
+                               any(not isinstance(row, dict) for row in state[field])):
+            raise ValueError(f"state.{field} must be an array of objects")
+    for item in state.get("items", []):
+        if not isinstance(item.get("name"), str):
+            raise ValueError("each state item must have a name")
+    return cast(dict[str, Any], state)
 
 
 def analyze_replenishment_state(args: dict[str, Any]) -> dict[str, Any]:
