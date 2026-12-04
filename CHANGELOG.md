@@ -4,7 +4,18 @@ All notable changes to Grocery Flywheel are documented here. The format
 follows [Keep a Changelog](https://keepachangelog.com/); versions match
 the single-sourced `__version__`.
 
-## [Unreleased] — 2026-08-16
+## [Unreleased] — 2026-11-12
+
+### Added
+
+- Native Hermes integration for the existing grocery engine (2026-11-08, #15).
+- Fail-closed dietary verdicts and a bounded native dashboard renderer
+  (2026-11-12, #16).
+
+### Fixed
+
+- MCP tools report malformed state shapes as invalid parameters instead of
+  internal errors.
 
 ### Security (from the adversarial QA pass: three-way independent review + dynamic e2e)
 
