@@ -211,12 +211,12 @@ def validate_canonical_state(state: Any) -> list[str]:
     else:
         if state["order"].get("schema_version") != SCHEMA_VERSION:
             errors.append("order missing schema_version")
-        for field in ("store", "date", "total"):
-            if field not in state["order"]:
-                errors.append(f"order missing {field}")
-        for field in ("store", "date"):
-            if field in state["order"] and not isinstance(state["order"][field], str):
-                errors.append(f"order.{field} must be a string")
+        for order_field in ("store", "date", "total"):
+            if order_field not in state["order"]:
+                errors.append(f"order missing {order_field}")
+        for order_field in ("store", "date"):
+            if order_field in state["order"] and not isinstance(state["order"][order_field], str):
+                errors.append(f"order.{order_field} must be a string")
         if "date" in state["order"] and isinstance(state["order"]["date"], str):
             if not is_iso_date(state["order"]["date"]):
                 errors.append("order.date must be an ISO date")
