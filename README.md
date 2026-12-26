@@ -1,6 +1,8 @@
 # Grocery Flywheel
 
-<p align="center"><img src="branding/grocery-flywheel-512.png" alt="Grocery Flywheel icon: raw green aventurine with a brass coin in a slot" width="160"></p>
+<p align="center">
+  <img src="branding/grocery-flywheel-hero.webp" alt="Grocery Flywheel — local-first household pantry runway and replenishment tool by KyaniteLabs" width="100%">
+</p>
 
 **Free, open-source, local-first groceries without decision fatigue.**
 
