@@ -1,14 +1,15 @@
 # Grocery Flywheel brand mark
 
-![Grocery Flywheel](./grocery-flywheel-512.png)
+![Grocery Flywheel hero banner](./grocery-flywheel-hero.webp)
 
-One raw, rough-broken chunk of green aventurine with a thick gold-brass coin dropped edge-first into a long sawn slit along its top ridge. The coin stands parallel to the slit, like a coin going into a piggy bank (owner, 2026-11-10: turned 90° from the earlier face-on coin; pick r16 C).
+A three-quarter overshot twin-rim translucent Moss Agate waterwheel with four spokes and seven natural Peridot buckets (six deep olive stocked buckets and one glowing lime-Peridot replenishment threshold bucket at the apex).
 
 | File | Size | Use |
 |---|---|---|
-| `grocery-flywheel.png` | 1024×1024 | Master, transparent background |
-| `grocery-flywheel-512.png` | 512×512 | README hero, app icon |
+| `grocery-flywheel.png` | 1024×1024 | Master icon, transparent background |
+| `grocery-flywheel-512.png` | 512×512 | App icon |
 | `grocery-flywheel-192.png` | 192×192 | PWA and touch icon |
 | `grocery-flywheel-32.png` | 32×32 | Favicon raster |
+| `grocery-flywheel-hero.webp` | 1280×720 | README & KyaniteLabs directory hero lockup |
 
-Part of the KyaniteLabs crystal icon family. Approved at the owner's eye-gate on 2026-11-10. Lockup: **GROCERY FLYWHEEL** in Chakra Petch Bold 700 with "by KyaniteLabs" in Chakra Petch Medium 500. The reasoning is in `docs/DESIGN-PREFLIGHT.md`.
+Lockup: **GROCERY** (`#f4f4f2`) + **FLYWHEEL** (`#9ad44b`) in Chakra Petch Bold 700, endorsed with the KyaniteLabs `K` mark and `by KyaniteLabs` in Chakra Petch Medium 500.
