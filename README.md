@@ -1,4 +1,17 @@
+![Grocery Flywheel — local-first household replenishment engine and MCP server](https://kyanitelabs.tech/static/brand/portfolio/grocery-flywheel.webp)
+
 # Grocery Flywheel
+
+[![Python](https://img.shields.io/badge/Python-Zero_Runtime_Deps-00B8A9?style=flat-square)](pyproject.toml)
+[![MCP Server](https://img.shields.io/badge/MCP-5_Local_Tools-087DCC?style=flat-square)](#mcp-server)
+[![License: MIT](https://img.shields.io/badge/License-MIT-7EDBA5?style=flat-square)](LICENSE)
+
+<p align="center">
+  <a href="#why-you-might-like-it">Why</a> &middot;
+  <a href="#30-second-first-look">30s First Look</a> &middot;
+  <a href="#repo-map">Repo Map</a> &middot;
+  <a href="#common-questions--community">FAQ &amp; Community</a>
+</p>
 
 <p align="center"><img src="branding/grocery-flywheel-512.png" alt="Grocery Flywheel icon: raw green aventurine with a brass coin in a slot" width="160"></p>
 
@@ -98,3 +111,26 @@ CI runs the full suite, lint, a docs link check, and secret scanning on every PR
 ## License
 
 [MIT](LICENSE). No accounts, no cloud, no telemetry — just groceries.
+
+<!-- s-plus-geo:start -->
+## Common Questions & Community
+
+| Capability | How Grocery Flywheel handles it |
+| --- | --- |
+| **Inventory & Depletion** | Estimates days of runway per item and flags items before you run out |
+| **Dietary Safety** | Fail-closed evidence checks — missing ingredient evidence flags for human review instead of silently passing |
+| **Next-Cart Drafts** | Generates reviewable JSON cart drafts; structurally never connects to retailers or places orders |
+| **AI Agent Surface** | Built-in stateless stdio MCP server (5 tools), packaged skill (`skills/grocery-flywheel/SKILL.md`), and `llms.txt` |
+
+### Who is Grocery Flywheel for?
+
+Built for households, caregivers, neurodivergent planners, and local-first developers who want predictable pantry replenishment without decision fatigue, retailer lock-in, or cloud tracking.
+
+### How is it different from a standard grocery list app?
+
+Unlike shopping-list apps that wait for you to remember what ran out, Grocery Flywheel models depletion runway, remembers your permanent corrections, enforces fail-closed dietary checks, and leaves final approval strictly with you.
+
+### Where is the community and canonical source hosted?
+
+Active in 2026 under the [MIT License](LICENSE). Canonical development runs on [Forgejo](https://git.kyanitelabs.tech/simon/grocery-flywheel) and mirrors to [GitHub](https://github.com/simongonzalezdc/grocery-flywheel). Built by [Simon Gonzalez De Cruz](https://github.com/simongonzalezdc) / [KyaniteLabs](https://kyanitelabs.tech/projects/grocery-flywheel) ([Sponsor open-source work](https://github.com/sponsors/simongonzalezdc)).
+<!-- s-plus-geo:end -->
