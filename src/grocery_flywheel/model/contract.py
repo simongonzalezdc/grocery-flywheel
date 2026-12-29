@@ -211,9 +211,9 @@ def validate_canonical_state(state: Any) -> list[str]:
     else:
         if state["order"].get("schema_version") != SCHEMA_VERSION:
             errors.append("order missing schema_version")
-        for field in ("store", "date", "total"):
-            if field not in state["order"]:
-                errors.append(f"order missing {field}")
+        for key in ("store", "date", "total"):
+            if key not in state["order"]:
+                errors.append(f"order missing {key}")
         for field in ("store", "date"):
             if field in state["order"] and not isinstance(state["order"][field], str):
                 errors.append(f"order.{field} must be a string")
